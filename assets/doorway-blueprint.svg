@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 760" fill="none">
+  <defs>
+    <pattern id="grid" width="48" height="48" patternUnits="userSpaceOnUse">
+      <path d="M48 0H0V48" stroke="#4F78A6" stroke-opacity=".16"/>
+      <circle cx="0" cy="0" r="1.5" fill="#4F78A6" fill-opacity=".26"/>
+    </pattern>
+    <linearGradient id="door" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#7BA5D9" stop-opacity=".16"/>
+      <stop offset="1" stop-color="#7BA5D9" stop-opacity=".03"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="760" fill="url(#grid)"/>
+  <g stroke="#37689E" stroke-opacity=".4" stroke-width="3">
+    <path d="M432 86h370v600H432z"/>
+    <path d="M456 110h322v552H456z" stroke-opacity=".3"/>
+    <path d="M432 86 655 124v524l-223 38z" fill="url(#door)"/>
+    <path d="M432 86v600m18-574v552" stroke-opacity=".48"/>
+    <path d="M432 686a345 345 0 0 0 223-38" stroke-dasharray="7 10"/>
+    <path d="M220 660h598" stroke-opacity=".24"/>
+    <path d="M500 176v390" stroke="#C49E55" stroke-width="9" stroke-linecap="round"/>
+    <path d="M500 176v390" stroke="#E4C47B" stroke-width="3" stroke-linecap="round"/>
+    <rect x="477" y="156" width="46" height="38" rx="10" fill="#D9E7F7" fill-opacity=".44" stroke="#648FC0"/>
+    <circle cx="500" cy="387" r="10" fill="#AFC9E7" fill-opacity=".7" stroke="#4F78A6"/>
+    <path d="M484 572h32v18h-32z" fill="#526D8D" fill-opacity=".32" stroke="#526D8D"/>
+    <path d="M500 590v56" stroke="#526D8D" stroke-width="10" stroke-linecap="round"/>
+    <path d="M482 646h36v12h-36z" fill="#526D8D" fill-opacity=".42" stroke="#526D8D"/>
+    <path d="M747 190v28m-11-11 11 11 11-11" stroke="#4F78A6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <g stroke="#37689E" stroke-opacity=".24" stroke-width="2">
+    <circle cx="738" cy="560" r="92"/>
+    <circle cx="738" cy="560" r="80"/>
+    <path d="M738 480v160m-80-80h160m-137-57 114 114m0-114L681 617"/>
+    <path d="M640 692c62 25 139 24 198-4" stroke-dasharray="4 9"/>
+  </g>
+</svg>

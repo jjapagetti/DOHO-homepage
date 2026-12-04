@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" fill="none">
+  <defs>
+    <linearGradient id="wave-red" x1="130" y1="120" x2="1460" y2="770" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#cf4958" stop-opacity=".2"/>
+      <stop offset=".48" stop-color="#9e1d30" stop-opacity=".36"/>
+      <stop offset="1" stop-color="#7f0f1d" stop-opacity=".12"/>
+    </linearGradient>
+    <linearGradient id="wave-rose" x1="160" y1="770" x2="1470" y2="210" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#d98b91" stop-opacity=".18"/>
+      <stop offset=".5" stop-color="#bd3548" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#8f1427" stop-opacity=".12"/>
+    </linearGradient>
+  </defs>
+  <path d="M-100 95C150 0 310 23 485 145c184 128 318 215 508 160 204-58 349-231 707-216" stroke="url(#wave-red)" stroke-width="126"/>
+  <path d="M-100 95C150 0 310 23 485 145c184 128 318 215 508 160 204-58 349-231 707-216" stroke="#fff" stroke-opacity=".74" stroke-width="34"/>
+  <path d="M-100 95C150 0 310 23 485 145c184 128 318 215 508 160 204-58 349-231 707-216" stroke="#a41428" stroke-opacity=".48" stroke-width="2"/>
+  <path d="M-90 803c225-202 400-230 587-123 179 102 303 197 490 139 200-61 351-218 703-165" stroke="url(#wave-rose)" stroke-width="122"/>
+  <path d="M-90 803c225-202 400-230 587-123 179 102 303 197 490 139 200-61 351-218 703-165" stroke="#fff" stroke-opacity=".72" stroke-width="36"/>
+  <path d="M-90 803c225-202 400-230 587-123 179 102 303 197 490 139 200-61 351-218 703-165" stroke="#a41428" stroke-opacity=".42" stroke-width="2"/>
+  <path d="M0 550c220-122 360-145 548-54s319 176 500 122 339-173 552-133" stroke="#b12539" stroke-opacity=".26" stroke-width="2"/>
+</svg>

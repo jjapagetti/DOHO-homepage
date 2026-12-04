@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" fill="none">
+  <defs>
+    <linearGradient id="outer-fold" x1="1080" y1="70" x2="1575" y2="880" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#58605b"/>
+      <stop offset=".34" stop-color="#a6aca8"/>
+      <stop offset=".68" stop-color="#e4e6e4"/>
+      <stop offset="1" stop-color="#fafbfa"/>
+    </linearGradient>
+    <linearGradient id="silver-fold" x1="1190" y1="120" x2="1510" y2="770" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#f9faf9"/>
+      <stop offset=".38" stop-color="#d1d5d2"/>
+      <stop offset=".72" stop-color="#e8eae8"/>
+      <stop offset="1" stop-color="#fff"/>
+    </linearGradient>
+    <linearGradient id="shadow-fold" x1="1325" y1="20" x2="1535" y2="650" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#555c58"/>
+      <stop offset=".5" stop-color="#9da39f"/>
+      <stop offset="1" stop-color="#f4f5f4"/>
+    </linearGradient>
+    <linearGradient id="soft-edge" x1="990" y1="550" x2="1560" y2="880" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#fff" stop-opacity="0"/>
+      <stop offset=".52" stop-color="#cfd3d0" stop-opacity=".48"/>
+      <stop offset="1" stop-color="#aeb3af" stop-opacity=".22"/>
+    </linearGradient>
+    <filter id="soft-shadow" x="930" y="-120" width="820" height="1240" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="30"/>
+    </filter>
+  </defs>
+  <ellipse cx="1450" cy="790" rx="360" ry="270" fill="#d5d8d6" fill-opacity=".26" filter="url(#soft-shadow)"/>
+  <path d="M1070-88c185 37 309 124 334 246 27 131-79 229-87 354-10 153 126 237 317 332v226h-663c157-160 210-305 147-435-59-121-196-167-210-301-12-123 68-244 162-422Z" fill="url(#outer-fold)"/>
+  <path d="M1155-70c152 77 236 168 232 276-4 107-97 185-121 289-31 133 55 232 216 329 59 36 119 72 176 116h-590c118-143 153-263 100-367-48-94-152-145-160-259-8-111 55-236 147-384Z" fill="url(#silver-fold)"/>
+  <path d="M1325-78c126 85 183 167 164 257-18 83-98 130-134 219-49 121 3 216 113 305 58 47 127 89 190 136h-365c85-122 106-227 60-319-42-85-118-138-112-235 5-99 54-228 84-363Z" fill="url(#shadow-fold)" fill-opacity=".78"/>
+  <path d="M1020 610c180-74 301-45 391 54 88 96 113 218 250 300" stroke="url(#soft-edge)" stroke-width="54" stroke-linecap="round"/>
+  <path d="M1110 654c148-49 246-15 321 72 59 69 95 153 179 212" stroke="#fff" stroke-opacity=".42" stroke-width="2"/>
+  <path d="M1168 688c114-27 192 11 248 79 46 56 77 118 139 164" stroke="#8a908c" stroke-opacity=".18" stroke-width="1.5"/>
+</svg>

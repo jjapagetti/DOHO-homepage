@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" fill="none">
+  <defs>
+    <linearGradient id="metal" x1="120" y1="150" x2="1500" y2="450" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#d9dcde" stop-opacity=".18"/>
+      <stop offset=".42" stop-color="#aeb2b5" stop-opacity=".48"/>
+      <stop offset=".55" stop-color="#f7f7f6" stop-opacity=".82"/>
+      <stop offset=".72" stop-color="#c3c6c8" stop-opacity=".5"/>
+      <stop offset="1" stop-color="#e5e6e6" stop-opacity=".16"/>
+    </linearGradient>
+    <linearGradient id="metal-rose" x1="250" y1="760" x2="1390" y2="300" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#dfe1e2" stop-opacity=".22"/>
+      <stop offset=".58" stop-color="#eee8e8" stop-opacity=".65"/>
+      <stop offset="1" stop-color="#bd3548" stop-opacity=".16"/>
+    </linearGradient>
+  </defs>
+  <path d="M-100 160c280 175 449 194 644 108 191-83 313-184 509-129 202 57 321 218 647 177" stroke="url(#metal)" stroke-width="146"/>
+  <path d="M-100 160c280 175 449 194 644 108 191-83 313-184 509-129 202 57 321 218 647 177" stroke="#55595d" stroke-opacity=".22" stroke-width="2"/>
+  <path d="M-100 212c280 174 449 193 644 107 191-82 313-183 509-128 202 57 321 218 647 177" stroke="#fff" stroke-opacity=".78" stroke-width="22"/>
+  <path d="M-120 690c244-155 409-200 602-126 207 80 325 229 525 181 192-46 354-202 713-141" stroke="url(#metal-rose)" stroke-width="128"/>
+  <path d="M-120 690c244-155 409-200 602-126 207 80 325 229 525 181 192-46 354-202 713-141" stroke="#55595d" stroke-opacity=".2" stroke-width="2"/>
+  <path d="M-100 752c238-147 405-194 597-119 208 81 327 228 528 179 192-46 353-198 705-139" stroke="#9e1d30" stroke-opacity=".28" stroke-width="2"/>
+  <path d="M1050 0c-13 194-91 326-235 427-102 71-193 139-246 274" stroke="#c9ccce" stroke-opacity=".38" stroke-width="66"/>
+</svg>

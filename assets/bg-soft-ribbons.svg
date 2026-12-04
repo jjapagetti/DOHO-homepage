@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" fill="none">
+  <defs>
+    <linearGradient id="soft-silver" x1="180" y1="760" x2="1450" y2="160" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#d98b91" stop-opacity=".72"/>
+      <stop offset=".48" stop-color="#f0c3c6" stop-opacity=".85"/>
+      <stop offset="1" stop-color="#d98b91" stop-opacity=".62"/>
+    </linearGradient>
+    <linearGradient id="soft-rose" x1="260" y1="720" x2="1420" y2="260" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#d98b91" stop-opacity=".34"/>
+      <stop offset=".55" stop-color="#d98b91" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#a41428" stop-opacity=".38"/>
+    </linearGradient>
+  </defs>
+  <path d="M-80 120c230 115 343 174 540 115 198-60 329-182 510-149 194 36 340 221 710 163" stroke="url(#soft-silver)" stroke-width="78"/>
+  <path d="M-80 120c230 115 343 174 540 115 198-60 329-182 510-149 194 36 340 221 710 163" stroke="#fff" stroke-opacity=".36" stroke-width="26"/>
+  <path d="M-100 812c255-72 408-209 610-166 207 43 328 209 531 177 187-30 315-191 650-142" stroke="url(#soft-silver)" stroke-width="96"/>
+  <path d="M-100 812c255-72 408-209 610-166 207 43 328 209 531 177 187-30 315-191 650-142" stroke="#fff" stroke-opacity=".36" stroke-width="32"/>
+  <path d="M-40 730c242-78 421-180 615-138 207 45 329 197 535 163 186-31 317-162 570-127" stroke="url(#soft-rose)" stroke-width="3"/>
+  <path d="M-20 773c245-77 421-180 617-137 205 44 329 197 533 161 187-33 316-162 560-125" stroke="#9e1d30" stroke-opacity=".48" stroke-width="1.5"/>
+</svg>

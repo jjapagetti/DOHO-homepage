@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" fill="none">
+  <defs>
+    <linearGradient id="glass-a" x1="120" y1="90" x2="760" y2="620" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#f4f5f5" stop-opacity=".82"/>
+      <stop offset="1" stop-color="#dfe2e4" stop-opacity=".48"/>
+    </linearGradient>
+    <linearGradient id="glass-b" x1="970" y1="160" x2="1460" y2="780" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#f7eeee" stop-opacity=".5"/>
+      <stop offset="1" stop-color="#e6e8e9" stop-opacity=".62"/>
+    </linearGradient>
+  </defs>
+  <path d="M0 0h470l402 334-447 189L0 384V0Z" fill="url(#glass-a)"/>
+  <path d="m0 456 425 67 449-189-175 566H0V456Z" fill="#e9ebec" fill-opacity=".4"/>
+  <path d="M1600 0h-338L870 334l363 117 367-106V0Z" fill="url(#glass-b)"/>
+  <path d="m1600 428-367 23-363-117 259 566h471V428Z" fill="#e8e8e8" fill-opacity=".44"/>
+  <path d="M-30 780 425 523l449-189 363 117 393 244" stroke="#9e1d30" stroke-opacity=".28" stroke-width="2"/>
+  <path d="M-20 830 425 575l449-189 363 117 393 244" stroke="#c7cacc" stroke-opacity=".8" stroke-width="2"/>
+  <path d="m60 0 480 900M1520 0 1040 900" stroke="#fff" stroke-opacity=".75" stroke-width="3"/>
+  <path d="M0 625 1600 245" stroke="#d4d7d9" stroke-opacity=".45" stroke-width="1"/>
+</svg>
